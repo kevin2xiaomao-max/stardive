@@ -12,6 +12,6 @@
 // by one team, and automatic signing fails for everyone else.
 
 DEVELOPMENT_TEAM =
-ICTRL_BUNDLE_PREFIX = com.openminis
+ICTRL_BUNDLE_PREFIX = com.xiaozhu
 
 #include? "Local.xcconfig"
